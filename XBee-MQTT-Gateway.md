@@ -3,11 +3,11 @@ I love XBees and the powerful capabilities they provide in a low-power device. O
 xbee2mqtt to the rescue. 
 
 Advantages:
- is internet transparent
- does not require you to configure a firewall/router/DSL modem etc to be able to reach the XBee from the internet
- runs on a raspberry pi
+ * TCP/IP transparent (thanks, MQTT!)
+ * does not require you to configure a firewall/router/DSL modem etc to be able to reach the XBee from the internet
+ * runs on a raspberry pi
 
 Disadvantages:
- requires an MQTT broker (not a biggie. Hosting is available for free.)
- crashes sometimes (still kinda buggy)
+ * requires an MQTT broker (not a biggie. Hosting is available for free.)
+ * crashes sometimes (still kinda buggy)
  
